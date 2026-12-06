@@ -51,7 +51,7 @@ The shaders are fragments: the host prepends a preamble and supplies the helpers
 ## Use
 
 ```
-npm install github:getmidgray/xtrans-demosaic#v1.0.0
+npm install github:getmidgray/xtrans-demosaic#v1.0.1
 ```
 
 Import the shaders as text with your bundler (`@getmidgray/xtrans-demosaic/glsl/lx_green.glsl`) and the table and pass order from `@getmidgray/xtrans-demosaic/librawXtrans.ts`.
