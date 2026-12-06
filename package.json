@@ -1,0 +1,13 @@
+{
+  "name": "@getmidgray/xtrans-demosaic",
+  "version": "1.0.0",
+  "description": "GLSL port of the X-Trans demosaic from LibRaw (CDDL-1.0)",
+  "license": "CDDL-1.0",
+  "repository": "github:getmidgray/xtrans-demosaic",
+  "type": "module",
+  "exports": {
+    "./librawXtrans.ts": "./ts/librawXtrans.ts",
+    "./glsl/*": "./glsl/*"
+  },
+  "files": ["glsl", "ts", "LICENSE", "README.md"]
+}
